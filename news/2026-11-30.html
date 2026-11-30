@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="겨울방학은 1년 중 유일하게 시험에 쫓기지 않는 구간입니다. 진도가 아니라 공부하는 방식을 바꾸는 시기로 쓰는 이유와 학년별 과제를 안내합니다.">
+  <title>겨울방학, 다음 1년이 여기서 결정됩니다 | 생각의힘 수학학원</title>
+  <link rel="canonical" href="https://thinkmath.kr/news/2026-11-30.html">
+  <link rel="stylesheet" href="../assets/css/style.css">
+
+  <style>
+    .post-wrap { max-width: 720px; margin: 0 auto; padding: 80px 24px; }
+    .post-back { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--color-text-light); margin-bottom: 40px; transition: color 0.2s; }
+    .post-back:hover { color: var(--color-text-main); }
+    .post-date { font-size: 13px; font-weight: 600; color: #b08800; margin-bottom: 12px; }
+    .post-title { font-size: 28px; font-weight: 700; color: var(--color-text-main); line-height: 1.4; margin-bottom: 40px; padding-bottom: 24px; border-bottom: 1px solid var(--color-border); }
+    .post-body { font-size: 16px; color: var(--color-text-sub); line-height: 2; }
+    .post-body p { margin-bottom: 20px; }
+    .post-body strong { color: var(--color-text-main); }
+    .post-body h2 { font-size: 20px; font-weight: 700; color: var(--color-text-main); margin: 52px 0 20px; padding-bottom: 12px; border-bottom: 2px solid var(--color-border); }
+
+    .vs-head { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 24px 0 10px; }
+    .vs-head div { text-align: center; font-size: 14px; font-weight: 700; color: var(--color-text-main); }
+    .vs-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 10px; }
+    .vs-box { border-radius: 8px; padding: 13px 16px; text-align: center; font-size: 13.5px; line-height: 1.6; }
+    .vs-box.sem { background: var(--color-bg-soft, #f7f5f0); border: 1px solid var(--color-border); color: var(--color-text-sub); }
+    .vs-box.brk { background: #FAECE7; border: 1px solid #F0997B; color: #993C1D; }
+    .vs-box.sem-end { background: var(--color-bg-soft, #f7f5f0); border: 1px solid var(--color-border); }
+    .vs-box.brk-end { background: #EAF3DE; border: 1px solid #97C459; }
+    .vs-box .vb-title { font-size: 14.5px; font-weight: 700; margin-bottom: 4px; }
+    .vs-box.sem-end .vb-title { color: var(--color-text-main); }
+    .vs-box.sem-end .vb-sub { color: var(--color-text-sub); font-size: 12.5px; }
+    .vs-box.brk-end .vb-title { color: #27500A; }
+    .vs-box.brk-end .vb-sub { color: #3B6D11; font-size: 12.5px; }
+
+    .mini-caption { text-align: center; font-size: 13.5px; color: var(--color-text-light); margin: 14px 0 32px; line-height: 1.8; }
+
+    .grade-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 24px 0 32px; }
+    .grade-card { background: #fff; border: 1px solid var(--color-border); border-radius: 10px; padding: 18px 20px; }
+    .grade-card.accent { border: 2px solid #b08800; }
+    .gc-head { display: flex; align-items: baseline; gap: 8px; margin-bottom: 10px; }
+    .gc-badge { flex-shrink: 0; font-size: 11.5px; font-weight: 700; padding: 3px 10px; border-radius: 12px; background: #fdf5e0; color: #8a6200; border: 1px solid #f0d878; }
+    .gc-label { font-size: 15px; font-weight: 700; color: var(--color-text-main); }
+    .grade-card > p { font-size: 13.5px; color: var(--color-text-sub); line-height: 1.75; margin: 0 0 10px; }
+    .gc-todo { background: var(--color-bg-soft, #f7f5f0); border-radius: 6px; padding: 10px 13px; font-size: 13.5px; color: var(--color-text-main); line-height: 1.6; font-weight: 600; }
+
+    .intensive-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 24px 0 14px; }
+    .int-col .ic-head { text-align: center; font-size: 14px; font-weight: 700; color: var(--color-text-main); margin-bottom: 12px; }
+    .int-block { border-radius: 8px; padding: 14px 16px; text-align: center; margin-bottom: 8px; }
+    .int-block .ib-title { font-size: 14.5px; font-weight: 700; margin-bottom: 4px; }
+    .int-block .ib-sub { font-size: 12.5px; }
+    .int-block.base { background: var(--color-bg-soft, #f7f5f0); border: 1px solid var(--color-border); }
+    .int-block.base .ib-title { color: var(--color-text-main); }
+    .int-block.base .ib-sub { color: var(--color-text-sub); }
+    .int-block.add { background: #FAECE7; border: 1px solid #F0997B; }
+    .int-block.add .ib-title, .int-block.add .ib-sub { color: #993C1D; }
+    .int-block.ext { background: #EAF3DE; border: 1px solid #97C459; }
+    .int-block.ext .ib-title, .int-block.ext .ib-sub { color: #27500A; }
+    .int-result { text-align: center; font-size: 13px; color: var(--color-text-light); margin-top: 10px; }
+
+    .highlight-box { border: 1px solid var(--color-border); background: var(--color-bg-soft, #f7f5f0); border-radius: 8px; padding: 22px 26px; margin: 24px 0; }
+    .highlight-box p { font-size: 15px; line-height: 1.9; margin: 0; color: var(--color-text-sub); }
+
+    .notice-box { background: #FAEEDA; border: 1px solid #FAC775; border-radius: 8px; padding: 18px 22px; margin: 16px 0 28px; }
+    .notice-box p { font-size: 14.5px; color: #633806; line-height: 1.85; margin: 0; }
+
+    .method-list { display: flex; flex-direction: column; gap: 10px; margin: 20px 0 28px; }
+    .method-item { display: flex; gap: 12px; align-items: flex-start; background: var(--color-bg-soft, #f7f5f0); border: 1px solid var(--color-border); border-radius: 8px; padding: 14px 18px; }
+    .method-item i { flex-shrink: 0; color: #b08800; font-size: 7px; margin-top: 11px; }
+    .method-item p { font-size: 14.5px; color: var(--color-text-sub); line-height: 1.75; margin: 0; }
+    .method-item p strong { color: var(--color-text-main); }
+
+    .system-cards { display: flex; flex-direction: column; gap: 14px; margin: 24px 0 32px; }
+    .system-card { border: 1px solid var(--color-border); border-radius: 8px; padding: 20px 24px; border-left: 4px solid #b08800; }
+    .system-card h3 { font-size: 15px; font-weight: 700; color: var(--color-text-main); margin-bottom: 8px; }
+    .system-card p { font-size: 14.5px; color: var(--color-text-sub); line-height: 1.85; margin: 0; }
+
+    .cta-box { border: 1px solid var(--color-border); border-radius: 10px; padding: 32px 28px; margin: 48px 0 32px; text-align: center; }
+    .cta-box p { font-size: 15px; color: var(--color-text-sub); margin-bottom: 20px; }
+    .cta-info { display: flex; justify-content: center; align-items: center; gap: 28px; flex-wrap: wrap; }
+    .cta-info-item .label { font-size: 11px; letter-spacing: 0.08em; color: var(--color-text-light); margin-bottom: 4px; }
+    .cta-info-item .value { font-size: 15px; font-weight: 600; color: var(--color-text-main); }
+    .cta-divider { width: 1px; height: 32px; background: var(--color-border); }
+
+    .post-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--color-border); }
+    .tag { display: inline-block; font-size: 12px; font-weight: 600; padding: 4px 12px; border-radius: 20px; letter-spacing: 0.03em; }
+    .tag--school { background: #e8f0fb; color: #1a5abf; border: 1px solid #c0d4f5; }
+    .tag--type { background: #fdf5e0; color: #8a6200; border: 1px solid #f0d878; }
+
+    @media (max-width: 560px) {
+      .post-title { font-size: 22px; }
+      .grade-grid { grid-template-columns: 1fr; }
+      .intensive-wrap { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <div class="post-wrap">
+
+      <a href="index.html" class="post-back">
+        <i class="fa-solid fa-arrow-left"></i> 학원소식으로 돌아가기
+      </a>
+
+      <p class="post-date">2026년 11월 30일</p>
+
+      <h1 class="post-title">겨울방학<br>다음 1년이 여기서 결정됩니다</h1>
+
+      <div class="post-body">
+
+        <p>겨울방학은 1년 중 유일하게 시험에 쫓기지 않는 구간입니다. 그래서 학기 중에는 손댈 수 없던 것 — 공부하는 방식 자체 — 을 바꿀 수 있는 유일한 시기이기도 합니다. 생각의힘 수학학원이 겨울방학에 진도 속도를 경쟁 요소로 삼지 않는 이유가 여기에 있습니다.</p>
+
+        <h2>학기 중에는 왜 방식을 못 바꿀까요?</h2>
+
+        <p>학기 중의 모든 계획은 다음 시험 날짜에 묶여 있습니다. 중간고사가 끝나면 기말이 기다리고, 기말이 끝나면 다음 학기 중간이 옵니다. 시험이 3주 앞에 있는데 "지금까지 풀던 방식이 잘못됐으니 처음부터 다시 잡자"고 하기는 어렵습니다. 당장 눈앞의 점수를 포기해야 하기 때문입니다.</p>
+
+        <p>그래서 비효율적인 방식을 알면서도 그대로 끌고 갑니다. 답만 확인하고 넘어가는 습관, 머릿속으로만 계산하는 습관, 시험 2주 전에 몰아치는 습관이 그렇게 1년을 갑니다.</p>
+
+        <div class="vs-head">
+          <div>학기 중</div>
+          <div>겨울방학</div>
+        </div>
+        <div class="vs-row">
+          <div class="vs-box sem">다음 시험 날짜에 묶임</div>
+          <div class="vs-box brk">당장 걸린 시험이 없음</div>
+        </div>
+        <div class="vs-row">
+          <div class="vs-box sem">점수를 포기할 수 없음</div>
+          <div class="vs-box brk">느려도 다시 시작할 여유</div>
+        </div>
+        <div class="vs-row">
+          <div class="vs-box sem-end">
+            <div class="vb-title">지금 방식 그대로 유지</div>
+            <div class="vb-sub">효율이 낮아도 끌고 감</div>
+          </div>
+          <div class="vs-box brk-end">
+            <div class="vb-title">방식 자체를 교정</div>
+            <div class="vb-sub">1년 중 유일한 구간</div>
+          </div>
+        </div>
+        <p class="mini-caption">방식을 바꾸려면 당장의 점수를 잠시 내려놓을 수 있어야 합니다</p>
+
+        <h2>그런데 역설적으로, 방학에 가장 많이 하는 일은 진도 빼기입니다</h2>
+
+        <p>시험이 없는 유일한 기간에, 정작 하는 일은 시험 기간에 하던 것을 더 빠른 속도로 하는 경우가 많습니다. 한 학기 과정을 두 바퀴 돌리고, 다음 학기 과정까지 나가고, 진도표를 보면 안심이 됩니다.</p>
+
+        <p>문제는 방식이 그대로라는 점입니다. 유형을 외우는 방식으로 진도를 나가면, 외워야 할 유형의 양만 늘어납니다. 학년이 올라갈수록 그 양은 감당할 수 없는 수준이 되고, 결국 고등학교에서 한계를 만납니다.</p>
+
+        <div class="highlight-box">
+          <p><strong>진도가 앞선 것과 준비가 된 것은 다릅니다.</strong></p>
+        </div>
+
+        <h2>학년별로 해야 할 일이 전혀 다릅니다</h2>
+
+        <p>겨울방학에 "다음 학기 선행"이라는 똑같은 계획을 세우는 경우가 많은데, 학년마다 지금 필요한 것이 다릅니다.</p>
+
+        <div class="grade-grid">
+          <div class="grade-card">
+            <div class="gc-head">
+              <span class="gc-badge">초5 · 6</span>
+              <span class="gc-label">중등 진입</span>
+            </div>
+            <p>중학교 첫 시험부터 논술형이 나옵니다. 답이 맞아도 과정이 없으면 감점되는 채점 방식은 시험 직전에 적응되지 않습니다.</p>
+            <div class="gc-todo">중1 선행이 아니라, 과정을 손으로 쓰는 습관</div>
+          </div>
+          <div class="grade-card">
+            <div class="gc-head">
+              <span class="gc-badge">중1</span>
+              <span class="gc-label">중2 준비</span>
+            </div>
+            <p>중2는 격차가 본격적으로 벌어지는 학년입니다. 추상화 수준이 올라가고 함수라는 새 사고 방식이 들어오면서, 익숙한 유형 대입이 처음 막힙니다.</p>
+            <div class="gc-todo">개념을 자기 언어로 설명하는 훈련</div>
+          </div>
+          <div class="grade-card">
+            <div class="gc-head">
+              <span class="gc-badge">중2</span>
+              <span class="gc-label">중3 준비</span>
+            </div>
+            <p>인수분해, 이차방정식, 이차함수, 삼각비 — 중3 과정은 전부 고1에서 확장되는 단원입니다.</p>
+            <div class="gc-todo">중학교 마지막 범위가 아니라 고등의 시작으로 다루기</div>
+          </div>
+          <div class="grade-card accent">
+            <div class="gc-head">
+              <span class="gc-badge">중3</span>
+              <span class="gc-label">고1 준비</span>
+            </div>
+            <p>이 학년만 상황이 다릅니다. 고1 1학기 내신이 수시 전략의 방향을 사실상 결정합니다.</p>
+            <div class="gc-todo">고1 1학기를 심화까지 완성하고, 지역 고교 기출로 검증한 뒤 다음 단계 결정</div>
+          </div>
+        </div>
+
+        <h2>"방식을 바꾼다"는 게 구체적으로 무엇인가요?</h2>
+
+        <p>막연한 말이 되지 않도록 저희가 겨울방학에 실제로 잡는 것들을 적습니다.</p>
+
+        <div class="method-list">
+          <div class="method-item">
+            <i class="fa-solid fa-circle"></i>
+            <p><strong>개념을 자기 언어로 다시 쓰는 것.</strong> 배운 내용을 설명할 수 있는지가 기준입니다. 문제 유형을 기억하는 것과는 다릅니다.</p>
+          </div>
+          <div class="method-item">
+            <i class="fa-solid fa-circle"></i>
+            <p><strong>풀이 과정을 끝까지 손으로 쓰는 것.</strong> 머릿속 계산을 허용하지 않습니다. 과정이 남아야 어디서 막혔는지가 드러나고, 그래야 고칠 수 있습니다.</p>
+          </div>
+          <div class="method-item">
+            <i class="fa-solid fa-circle"></i>
+            <p><strong>틀린 이유를 추적하는 것.</strong> 답을 확인하고 넘어가는 것과, 문제를 덜 읽었는지·해석을 잘못했는지·개념 연결을 못 했는지·순서를 잘못 세웠는지 중 어디서 끊겼는지 찾는 것은 다른 작업입니다.</p>
+          </div>
+          <div class="method-item">
+            <i class="fa-solid fa-circle"></i>
+            <p><strong>문제를 끝까지 읽는 것.</strong> 식도 계산도 맞았는데 문제가 요구한 최종 값을 확인하지 않아 틀리는 경우는 실력이 아니라 습관의 문제입니다.</p>
+          </div>
+        </div>
+
+        <p>이 네 가지는 시험 기간에 가르칠 수 없습니다. 당장 점수가 급한 상황에서는 학생도 받아들이지 않습니다.</p>
+
+        <h2>저희 겨울 특강은 진도를 더 나가지 않습니다</h2>
+
+        <p>겨울방학 특강이라고 하면 보통 별도 커리큘럼으로 진도를 더 빼는 수업을 떠올리게 됩니다. 저희는 그렇게 하지 않습니다.</p>
+
+        <p>생각의힘의 겨울 특강은 <strong>기존 수업 시간을 1시간 연장하는 방식</strong>입니다. 새로운 진도를 추가하는 것이 아니라, 한 자리에 앉아 집중을 유지하는 시간 자체를 늘리는 훈련입니다. 선택 사항이며, 원하시는 경우에만 진행합니다.</p>
+
+        <div class="intensive-wrap">
+          <div class="int-col">
+            <div class="ic-head">흔한 겨울 특강</div>
+            <div class="int-block base">
+              <div class="ib-title">기존 수업</div>
+              <div class="ib-sub">정규 진도</div>
+            </div>
+            <div class="int-block add">
+              <div class="ib-title">별도 특강 커리큘럼</div>
+              <div class="ib-sub">진도를 더 추가</div>
+            </div>
+            <p class="int-result">배우는 양이 늘어납니다</p>
+          </div>
+          <div class="int-col">
+            <div class="ic-head">생각의힘</div>
+            <div class="int-block base">
+              <div class="ib-title">기존 수업</div>
+              <div class="ib-sub">정규 진도 그대로</div>
+            </div>
+            <div class="int-block ext">
+              <div class="ib-title">같은 수업에서 1시간 연장</div>
+              <div class="ib-sub">집중 유지 훈련 · 선택</div>
+            </div>
+            <p class="int-result">앉아 있을 수 있는 시간이 늘어납니다</p>
+          </div>
+        </div>
+
+        <p>많은 학생이 고등학교에 올라가서 겪는 어려움 중 하나는 내용이 어려워서가 아니라, <strong>한 번에 버텨야 하는 시간이 길어져서</strong> 생깁니다. 수업 시간도, 자습 시간도, 시험 시간도 늘어납니다. 40분이 한계인 학생이 90분을 앉아 있어야 하는 상황이 됩니다.</p>
+
+        <p>집중 지속 시간은 그 자체로 실력의 일부입니다. 그런데 이건 설명해서 늘릴 수 있는 것이 아니라 실제로 앉아 있는 경험을 쌓아야 늘어납니다. 시험이 없는 방학이 이 훈련에 가장 적합한 이유입니다.</p>
+
+        <h2>어떤 프로그램으로, 왜 그렇게 하나요</h2>
+
+        <div class="system-cards">
+          <div class="system-card">
+            <h3>개별진도</h3>
+            <p>겨울방학에는 학년별로 해야 할 일이 다르다고 말씀드렸는데, 사실 같은 학년 안에서도 필요한 것이 다릅니다. 개념이 흔들리는 학생과 개념은 되는데 적용에서 막히는 학생에게 같은 진도를 나가는 것은 둘 다에게 손해입니다. 그래서 반 단위 일괄 진도가 아니라 개별진도 형태로 진행합니다. 원장이 직접 모든 수업을 하고 소수정예를 고수하는 이유가 여기에 있습니다. 학생 한 명의 현재 상태를 아는 사람이 직접 가르쳐야 가능한 구조이기 때문입니다.</p>
+          </div>
+          <div class="system-card">
+            <h3>개념노트</h3>
+            <p>배운 개념을 자기 언어로 다시 씁니다. 설명을 듣고 이해했다고 느끼는 것과, 스스로 재구성해보는 것은 완전히 다른 수준의 이해입니다. 흐릿한 개념으로는 문제에서 필요한 것을 끌어낼 수 없습니다.</p>
+          </div>
+          <div class="system-card">
+            <h3>수학 전용 연습장</h3>
+            <p>모든 문제의 풀이 과정을 손으로 씁니다. 답만 쓰는 것은 허용하지 않습니다. 머릿속 판단을 밖으로 꺼내야 어디서 어긋났는지가 드러나기 때문입니다. 과정이 남지 않으면 가르치는 쪽도 무엇을 고쳐야 할지 알 수 없습니다.</p>
+          </div>
+          <div class="system-card">
+            <h3>오답 추적</h3>
+            <p>틀린 문제를 확인하고 넘어가는 것은 오답 정리가 아닙니다. 같은 유형에서 반복해서 틀리는 학생은 대부분 오답을 한 번 보고 이해했다고 착각한 경우입니다. 어느 단계에서 끊겼는지를 직접 써봐야 같은 자리에서 다시 틀리지 않습니다.</p>
+          </div>
+          <div class="system-card">
+            <h3>필드코치식 시범</h3>
+            <p>수업에서 완성된 풀이를 보여주지 않습니다. 문제를 처음 보는 사람처럼 다시 읽고, 무엇을 요구하는지, 주어진 조건이 왜 주어졌는지, 출제자가 무엇을 평가하려 하는지를 짚어가며 풉니다. 막혔을 때 어디로 돌아가 다시 시작하는지까지 그대로 보여줍니다. 학생이 배워야 하는 건 답이 아니라 접근하는 순서이기 때문입니다.</p>
+          </div>
+        </div>
+
+        <p>이 도구들의 공통점은 전부 <strong>직접 손으로 해야 한다</strong>는 것입니다. 스스로 끝까지 해낸 경험이 쌓여야 자기효능감이 생기고, 그 힘으로 다음 단계에 도전할 수 있다고 보기 때문입니다.</p>
+
+        <h2>방학에는 성과가 보이지 않는다는 문제</h2>
+
+        <p>겨울방학의 어려움이 하나 더 있습니다. 시험이 없으니 잘 되고 있는지 확인할 방법이 없다는 점입니다. 겨울방학의 결과는 3월이 아니라 4월 말 첫 시험에서야 드러납니다. 그 사이 두 달 동안 학부모는 판단할 근거 없이 기다려야 합니다.</p>
+
+        <div class="notice-box">
+          <p>저희는 이 구간을 데이터로 열어둡니다. 학부모님께 제공되는 학습 리포트 페이지에서 출결, 숙제완료율, 수업참여도, 시험 점수를 4주부터 16주까지 원하는 기간으로 조회하실 수 있습니다. <strong>방학 시작 시점과 지금을 직접 비교하실 수 있다는 뜻입니다.</strong></p>
+        </div>
+
+        <p>성적표가 나오기 전까지 깜깜한 기간을, 쌓이는 데이터로 확인하실 수 있게 하는 것이 목적입니다.</p>
+
+        <h2>솔직하게 말씀드리겠습니다</h2>
+
+        <p>선행 중심의 학습을 원하시는 분께는 맞지 않을 수 있습니다. 한 방학에 여러 학기 과정을 돌리는 식의 운영은 하지 않습니다. 수업을 듣는 것 외에 스스로 쓰고 정리하는 과정을 부담스러워하는 학생에게도 효과를 기대하기 어렵습니다.</p>
+
+        <p>반면 지금까지 성적은 유지해왔지만 이 방식으로 다음 학년도 괜찮을지 확신이 서지 않으신다면, 한 번 이야기 나눠보시길 권합니다. 아이의 현재 상태를 말씀해 주시면 무엇이 필요한지 솔직하게 함께 판단해보겠습니다.</p>
+
+        <h2>겨울방학은 생각보다 짧습니다</h2>
+
+        <p>기말이 끝나고 방학이 시작되지만, 연말연시와 설 연휴가 중간에 들어갑니다. 실제로 집중할 수 있는 기간은 달력에 보이는 것보다 짧습니다. 그리고 3월이 되면 학년이 바뀌고, 다시 시험 일정에 묶입니다.</p>
+
+        <p><strong>방식을 바꿀 수 있는 다음 기회는 1년 뒤입니다.</strong></p>
+
+        <div class="cta-box">
+          <p>편하게 문의해 주세요</p>
+          <div class="cta-info">
+            <div class="cta-info-item">
+              <div class="label">위치</div>
+              <div class="value">수지 신봉종합상가 4층</div>
+            </div>
+            <div class="cta-divider"></div>
+            <div class="cta-info-item">
+              <div class="label">전화</div>
+              <div class="value">031-272-8209</div>
+            </div>
+            <div class="cta-divider"></div>
+            <div class="cta-info-item">
+              <div class="label">대상</div>
+              <div class="value">초5 — 고2</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="post-tags">
+          <span class="tag tag--school">#예비중1</span>
+          <span class="tag tag--school">#예비고1</span>
+          <span class="tag tag--type">#겨울방학</span>
+          <span class="tag tag--type">#예비중2</span>
+          <span class="tag tag--type">#예비중3</span>
+          <span class="tag tag--type">#수지구수학학원</span>
+          <span class="tag tag--type">#신봉동수학학원</span>
+          <span class="tag tag--type">#원장직강</span>
+          <span class="tag tag--type">#소수정예</span>
+          <span class="tag tag--type">#개별진도</span>
+          <span class="tag tag--type">#생각의힘수학학원</span>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="../assets/js/components.js"></script>
+</body>
+</html>
