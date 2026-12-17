@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="2026년 12월 17일 시행 홍천중학교 2학년 2학기 기말고사 수학 분석. 시간이 부족했던 이유를 배점 구조로 짚었습니다.">
+  <title>홍천중 2학년 2학기 기말 수학 분석 | 생각의힘 수학학원</title>
+  <link rel="canonical" href="https://thinkmath.kr/school_news/2026-12-17.html">
+  <link rel="stylesheet" href="../assets/css/style.css">
+
+  <style>
+    .post-wrap { max-width: 720px; margin: 0 auto; padding: 80px 24px; }
+    .post-back { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--color-text-light); margin-bottom: 40px; transition: color 0.2s; }
+    .post-back:hover { color: var(--color-text-main); }
+    .post-date { font-size: 13px; font-weight: 600; color: #b08800; margin-bottom: 12px; }
+    .post-title { font-size: 28px; font-weight: 700; color: var(--color-text-main); line-height: 1.4; margin-bottom: 40px; padding-bottom: 24px; border-bottom: 1px solid var(--color-border); }
+    .post-body { font-size: 16px; color: var(--color-text-sub); line-height: 2; }
+    .post-body p { margin-bottom: 20px; }
+    .post-body strong { color: var(--color-text-main); }
+    .post-body h2 { font-size: 20px; font-weight: 700; color: var(--color-text-main); margin: 52px 0 20px; padding-bottom: 12px; border-bottom: 2px solid var(--color-border); }
+
+    .info-table { width: 100%; border-collapse: collapse; margin: 24px 0 32px; font-size: 14.5px; }
+    .info-table th, .info-table td { border: 1px solid var(--color-border); padding: 11px 14px; text-align: left; }
+    .info-table th { background: var(--color-bg-soft, #f7f5f0); font-weight: 600; color: var(--color-text-main); width: 28%; }
+    .info-table td { color: var(--color-text-sub); }
+
+    .unit-row { display: flex; gap: 8px; margin: 24px 0 10px; align-items: stretch; }
+    .unit-box { border-radius: 8px; padding: 14px 10px; text-align: center; }
+    .unit-box.u-main { flex: 42; background: #FAECE7; border: 1px solid #F0997B; }
+    .unit-box.u-sub { flex: 16; background: var(--color-bg-soft, #f7f5f0); border: 1px solid var(--color-border); }
+    .unit-box.u-sub2 { flex: 15; background: var(--color-bg-soft, #f7f5f0); border: 1px solid var(--color-border); }
+    .unit-box.u-prob { flex: 27; background: #E1F5EE; border: 1px solid #5DCAA5; }
+    .unit-box .ub-t { font-size: 14px; font-weight: 700; margin-bottom: 3px; line-height: 1.4; }
+    .unit-box .ub-s { font-size: 12px; line-height: 1.5; }
+    .u-main .ub-t, .u-main .ub-s { color: #993C1D; }
+    .u-prob .ub-t, .u-prob .ub-s { color: #0F6E56; }
+    .u-sub .ub-t, .u-sub2 .ub-t { color: var(--color-text-main); }
+    .u-sub .ub-s, .u-sub2 .ub-s { color: var(--color-text-sub); }
+
+    .chip-label { font-size: 12.5px; color: var(--color-text-light); margin: 0 0 8px; }
+    .chip-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
+    .chip { flex: 1 1 52px; min-width: 52px; border-radius: 6px; padding: 9px 2px; text-align: center; background: var(--color-bg-soft, #f7f5f0); border: 1px solid var(--color-border); }
+    .chip.hot { background: #FAECE7; border: 1px solid #F0997B; }
+    .chip .cn { font-size: 14px; font-weight: 700; color: var(--color-text-main); display: block; }
+    .chip .cp { font-size: 11.5px; color: var(--color-text-light); }
+    .chip.hot .cn, .chip.hot .cp { color: #993C1D; }
+
+    .zone-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 16px 0 14px; }
+    .zone-box { background: #FAECE7; border: 1px solid #F0997B; border-radius: 8px; padding: 16px 18px; text-align: center; }
+    .zone-box .zb-t { font-size: 15px; font-weight: 700; color: #993C1D; margin-bottom: 6px; }
+    .zone-box .zb-s { font-size: 12.5px; color: #993C1D; line-height: 1.7; }
+
+    .anat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 24px 0 14px; }
+    .anat-card { background: #FAECE7; border: 1px solid #F0997B; border-radius: 8px; padding: 16px 18px; }
+    .anat-card .ac-t { font-size: 14.5px; font-weight: 700; color: #993C1D; margin-bottom: 8px; }
+    .anat-card .ac-s { font-size: 12.5px; color: #993C1D; line-height: 1.8; }
+
+    .boki-head { background: #FAECE7; border: 1px solid #F0997B; border-radius: 8px; padding: 14px 16px; text-align: center; margin-bottom: 10px; }
+    .boki-head .bh-t { font-size: 14.5px; font-weight: 700; color: #993C1D; margin-bottom: 3px; }
+    .boki-head .bh-s { font-size: 12.5px; color: #993C1D; }
+    .boki-judge { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin-bottom: 10px; }
+    .boki-judge div { background: var(--color-bg-soft, #f7f5f0); border: 1px solid var(--color-border); border-radius: 6px; padding: 11px 4px; text-align: center; font-size: 13px; font-weight: 600; color: var(--color-text-main); }
+    .boki-result { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px; }
+    .boki-result .br-ok { background: #E1F5EE; border: 1px solid #5DCAA5; border-radius: 8px; padding: 14px; text-align: center; }
+    .boki-result .br-no { background: #FAECE7; border: 1px solid #F0997B; border-radius: 8px; padding: 14px; text-align: center; }
+    .boki-result .brt { font-size: 14px; font-weight: 700; margin-bottom: 3px; }
+    .boki-result .brs { font-size: 12.5px; }
+    .br-ok .brt, .br-ok .brs { color: #0F6E56; }
+    .br-no .brt, .br-no .brs { color: #993C1D; }
+    .flow-arrow { text-align: center; color: var(--color-text-light); font-size: 15px; line-height: 1; margin: 6px 0; }
+
+    .mini-caption { text-align: center; font-size: 13px; color: var(--color-text-light); margin: 12px 0 32px; line-height: 1.8; }
+
+    .highlight-box { border: 1px solid var(--color-border); background: var(--color-bg-soft, #f7f5f0); border-radius: 8px; padding: 22px 26px; margin: 24px 0; }
+    .highlight-box p { font-size: 15px; line-height: 1.9; margin: 0; color: var(--color-text-sub); }
+
+    .notice-box { background: #FAEEDA; border: 1px solid #FAC775; border-radius: 8px; padding: 18px 22px; margin: 16px 0 28px; }
+    .notice-box p { font-size: 14.5px; color: #633806; line-height: 1.85; margin: 0; }
+
+    .system-cards { display: flex; flex-direction: column; gap: 14px; margin: 24px 0 32px; }
+    .system-card { border: 1px solid var(--color-border); border-radius: 8px; padding: 20px 24px; border-left: 4px solid #b08800; }
+    .system-card h3 { font-size: 15px; font-weight: 700; color: var(--color-text-main); margin: 0 0 8px; }
+    .system-card p { font-size: 14.5px; color: var(--color-text-sub); line-height: 1.85; margin: 0; }
+
+    .cta-box { border: 1px solid var(--color-border); border-radius: 10px; padding: 32px 28px; margin: 48px 0 32px; text-align: center; }
+    .cta-box p { font-size: 15px; color: var(--color-text-sub); margin-bottom: 20px; }
+    .cta-info { display: flex; justify-content: center; align-items: center; gap: 28px; flex-wrap: wrap; }
+    .cta-info-item .label { font-size: 11px; letter-spacing: 0.08em; color: var(--color-text-light); margin-bottom: 4px; }
+    .cta-info-item .value { font-size: 15px; font-weight: 600; color: var(--color-text-main); }
+    .cta-divider { width: 1px; height: 32px; background: var(--color-border); }
+
+    .post-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--color-border); }
+    .tag { display: inline-block; font-size: 12px; font-weight: 600; padding: 4px 12px; border-radius: 20px; letter-spacing: 0.03em; }
+    .tag--school { background: #e8f0fb; color: #1a5abf; border: 1px solid #c0d4f5; }
+    .tag--type { background: #fdf5e0; color: #8a6200; border: 1px solid #f0d878; }
+
+    @media (max-width: 560px) {
+      .post-title { font-size: 22px; }
+      .unit-row { flex-direction: column; }
+      .anat-grid, .zone-row, .boki-result { grid-template-columns: 1fr; }
+      .chip { flex: 1 1 44px; min-width: 44px; }
+    }
+  </style>
+</head>
+
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <div class="post-wrap">
+
+      <a href="../news/index.html" class="post-back">
+        <i class="fa-solid fa-arrow-left"></i> 목록으로 돌아가기
+      </a>
+
+      <p class="post-date">2026년 12월 17일</p>
+
+      <h1 class="post-title">홍천중 2학년 기말<br>시간이 모자랐던 이유</h1>
+
+      <div class="post-body">
+
+        <p>2026년 12월 17일 치러진 홍천중학교 2학년 2학기 기말고사 수학 시험지를 분석했습니다.</p>
+
+        <p>시험을 마친 학생들이 공통적으로 <strong>시간이 부족했다</strong>고 했습니다. 체감 난이도도 높았습니다. 그런데 시험지를 뜯어보면 <strong>문항 하나하나가 특별히 어려워서가 아니라, 배치가 시간을 쓰도록 설계되어 있습니다.</strong> 이게 이번 시험의 핵심입니다.</p>
+
+        <h2>시험 개요</h2>
+
+        <table class="info-table">
+          <tr><th>시행</th><td>2026년 12월 17일 3교시</td></tr>
+          <tr><th>문항 수</th><td>24문항, 전부 선택형</td></tr>
+          <tr><th>배점</th><td>3점 4문항 / 4점 12문항 / 5점 8문항</td></tr>
+        </table>
+
+        <h2>단원별 분포 — 닮음이 42점입니다</h2>
+
+        <div class="unit-row">
+          <div class="unit-box u-main">
+            <div class="ub-t">도형의 닮음<br>42점</div>
+            <div class="ub-s">1번 — 10번</div>
+          </div>
+          <div class="unit-box u-sub">
+            <div class="ub-t">16점</div>
+            <div class="ub-s">피타고라스</div>
+          </div>
+          <div class="unit-box u-sub2">
+            <div class="ub-t">15점</div>
+            <div class="ub-s">경우의 수</div>
+          </div>
+          <div class="unit-box u-prob">
+            <div class="ub-t">확률<br>27점</div>
+            <div class="ub-s">19번 — 24번</div>
+          </div>
+        </div>
+        <p class="mini-caption">한 단원이 전체의 42퍼센트입니다<br>보통 시험에서 보기 어려운 쏠림입니다</p>
+
+        <p>그리고 문항 번호가 1번부터 10번까지 연속입니다. <strong>시험지를 펴면 닮음 10문항을 먼저 통과해야 뒤로 갈 수 있는 구조</strong>입니다.</p>
+
+        <p>9월 중간고사를 분석했을 때 "기말 범위가 학생들이 가장 어려워하는 닮음 활용과 경우의 수·확률이라 체감 난이도 차이가 크게 벌어질 것"이라고 말씀드렸는데, 배점이 그대로 그 방향으로 쏠렸습니다.</p>
+
+        <h2>시간 부족의 원인은 배점 배치에 있습니다</h2>
+
+        <p class="chip-label">1번 — 12번</p>
+        <div class="chip-row">
+          <div class="chip"><span class="cn">1</span><span class="cp">3점</span></div>
+          <div class="chip"><span class="cn">2</span><span class="cp">3점</span></div>
+          <div class="chip"><span class="cn">3</span><span class="cp">4점</span></div>
+          <div class="chip"><span class="cn">4</span><span class="cp">4점</span></div>
+          <div class="chip"><span class="cn">5</span><span class="cp">4점</span></div>
+          <div class="chip"><span class="cn">6</span><span class="cp">4점</span></div>
+          <div class="chip hot"><span class="cn">7</span><span class="cp">5점</span></div>
+          <div class="chip hot"><span class="cn">8</span><span class="cp">5점</span></div>
+          <div class="chip hot"><span class="cn">9</span><span class="cp">5점</span></div>
+          <div class="chip hot"><span class="cn">10</span><span class="cp">5점</span></div>
+          <div class="chip"><span class="cn">11</span><span class="cp">3점</span></div>
+          <div class="chip"><span class="cn">12</span><span class="cp">4점</span></div>
+        </div>
+
+        <p class="chip-label">13번 — 24번</p>
+        <div class="chip-row">
+          <div class="chip"><span class="cn">13</span><span class="cp">4점</span></div>
+          <div class="chip hot"><span class="cn">14</span><span class="cp">5점</span></div>
+          <div class="chip"><span class="cn">15</span><span class="cp">3점</span></div>
+          <div class="chip"><span class="cn">16</span><span class="cp">4점</span></div>
+          <div class="chip"><span class="cn">17</span><span class="cp">4점</span></div>
+          <div class="chip"><span class="cn">18</span><span class="cp">4점</span></div>
+          <div class="chip"><span class="cn">19</span><span class="cp">4점</span></div>
+          <div class="chip"><span class="cn">20</span><span class="cp">4점</span></div>
+          <div class="chip"><span class="cn">21</span><span class="cp">4점</span></div>
+          <div class="chip hot"><span class="cn">22</span><span class="cp">5점</span></div>
+          <div class="chip hot"><span class="cn">23</span><span class="cp">5점</span></div>
+          <div class="chip hot"><span class="cn">24</span><span class="cp">5점</span></div>
+        </div>
+
+        <div class="zone-row">
+          <div class="zone-box">
+            <div class="zb-t">7 — 10번 · 20점</div>
+            <div class="zb-s">닮음 고난도 네 문항이 연속<br>시간이 가장 많이 들어가는 구간</div>
+          </div>
+          <div class="zone-box">
+            <div class="zb-t">22 — 24번 · 15점</div>
+            <div class="zb-s">확률 응용 세 문항이 맨 끝<br>앞에서 밀리면 손도 못 대는 자리</div>
+          </div>
+        </div>
+
+        <div class="highlight-box">
+          <p>앞 구간에서 시간을 쓴 학생은 뒤 구간 15점을 읽지도 못하고 끝납니다. <strong>못 풀어서 틀린 게 아니라, 볼 시간이 없어서 비는 구조</strong>입니다.</p>
+        </div>
+
+        <h2>7번부터 10번이 시간을 먹는 이유</h2>
+
+        <div class="anat-grid">
+          <div class="anat-card">
+            <div class="ac-t">7번 · 이등변삼각형</div>
+            <div class="ac-s">수선의 발 두 개와 교점 G<br>길이 없이 넓이비만 요구</div>
+          </div>
+          <div class="anat-card">
+            <div class="ac-t">8번 · 평행사변형</div>
+            <div class="ac-s">대각선 교점을 지나는 직선<br>보기 세 개를 각각 판정</div>
+          </div>
+          <div class="anat-card">
+            <div class="ac-t">9번 · 사다리꼴</div>
+            <div class="ac-s">비 세 개가 사슬로 연결<br>최솟값까지 추가로 요구</div>
+          </div>
+          <div class="anat-card">
+            <div class="ac-t">10번 · 중선과 평행선</div>
+            <div class="ac-s">교점 두 개를 새로 정의<br>보기 세 개를 각각 판정</div>
+          </div>
+        </div>
+        <p class="mini-caption">네 문항 모두 그림에 없는 관계를 스스로 복원해야 합니다<br>공식을 아는 것과 어디에 쓸지 찾아내는 것은 다른 능력입니다</p>
+
+        <h2>보기형 세 문항이 전부 5점입니다</h2>
+
+        <div class="boki-head">
+          <div class="bh-t">8번 · 10번 · 14번 — 모두 보기형, 모두 5점</div>
+          <div class="bh-s">합계 15점</div>
+        </div>
+        <div class="flow-arrow">↓</div>
+        <div class="boki-judge">
+          <div>보기 ㄱ 판정</div>
+          <div>보기 ㄴ 판정</div>
+          <div>보기 ㄷ 판정</div>
+        </div>
+        <div class="flow-arrow">↓</div>
+        <div class="boki-result">
+          <div class="br-ok">
+            <div class="brt">세 개 전부 정확</div>
+            <div class="brs">5점</div>
+          </div>
+          <div class="br-no">
+            <div class="brt">하나라도 어긋남</div>
+            <div class="brs">0점 · 부분점수 없음</div>
+          </div>
+        </div>
+
+        <div class="notice-box">
+          <p>보기 하나를 80퍼센트 정확도로 판정하는 학생이라면 0.8 × 0.8 × 0.8 = 약 51퍼센트입니다. 한 문항을 맞힐 확률이 절반으로 떨어집니다. 세 문항 15점이 전부 이 구조라, 보기 두 개를 맞히고 하나를 놓친 학생과 세 개를 다 맞힌 학생 사이에 15점이 통째로 벌어집니다.</p>
+        </div>
+
+        <h2>뒤쪽 확률 세 문항도 확률 문제가 아닙니다</h2>
+
+        <p>22, 23, 24번이 연속 5점인데, 세 문항 다 확률 공식만으로는 안 풀립니다. 앞단에 다른 개념이 하나씩 붙어 있습니다.</p>
+
+        <p><strong>22번</strong>은 좌표평면 위 세 점으로 만든 삼각형의 넓이가 10 이상일 확률입니다. 확률을 구하기 전에 넓이 조건을 정리하면 (7−a)(7−b) ≥ 20이 되고, 결국 <strong>이 부등식을 만족하는 순서쌍을 세는 문제</strong>가 됩니다. 도형과 경우의 수가 확률 안에 들어가 있습니다.</p>
+
+        <p><strong>23번</strong>은 주사위 눈에 따라 정사각형 위를 이동하는 규칙을 읽고, 두 번 던져 특정 꼭짓점에 도착하는 경로를 추적해야 합니다. 규칙 자체가 세 줄이라 읽는 데만 시간이 걸립니다.</p>
+
+        <p><strong>24번</strong>은 두 수의 곱의 약수가 3개 이하일 확률입니다. <strong>약수가 3개인 수가 어떤 수인지</strong>(소수의 제곱)를 먼저 알아야 합니다. 1학년 때 배운 내용이 여기서 조건으로 쓰입니다.</p>
+
+        <p>세 문항 모두 확률을 배운 직후라 공식은 알지만, 그 앞단에서 막힙니다. 그런데 <strong>이 구간이 시험지 맨 끝</strong>입니다.</p>
+
+        <h2>중간고사와 성격이 완전히 다릅니다</h2>
+
+        <p>9월 중간고사를 분석했을 때는 난이도가 평이했고, 보기 문항이 많아서 <strong>급하게 풀거나 개념 정리가 덜 된 학생이 실수할 여지가 높은 형태</strong>였습니다. 이번 기말은 다릅니다.</p>
+
+        <div class="highlight-box">
+          <p><strong>중간은 실수로 깎였고, 기말은 못 풀어서 깎입니다.</strong> 7~10번과 22~24번은 조심한다고 해결되는 문항이 아닙니다. 접근 자체를 못 찾으면 시간만 쓰고 넘어가게 됩니다.</p>
+        </div>
+
+        <p>그래서 <strong>중간고사에서 90점대를 받았던 학생도 이번에 크게 떨어질 수 있습니다.</strong> 실수를 줄이는 능력과 막힌 문제에서 길을 찾는 능력은 다른 것이기 때문입니다.</p>
+
+        <h2>시간이 부족했다는 말이 가리키는 것</h2>
+
+        <p>시험을 마친 학생들이 시간 부족을 말했다면, 그건 보통 두 가지 중 하나입니다.</p>
+
+        <p><strong>계산이 느려서인 경우</strong>가 있습니다. 이건 연습량으로 해결됩니다.</p>
+
+        <p>하지만 이번 시험은 다릅니다. <strong>어디서 막힐지 모른 채 들어가서, 막힌 문제를 붙들고 있다가 시간을 쓴 경우</strong>입니다. 7번에서 막힌 학생이 그 문항을 10분 붙들면 22~24번 15점을 아예 못 봅니다. 반대로 7번을 과감히 넘기고 뒤를 먼저 푼 학생은 같은 실력으로도 15점을 더 확보합니다.</p>
+
+        <p><strong>이건 실력 차이가 아니라 시험 운영의 차이입니다.</strong> 그리고 실제 시험장에서 이 판단을 하려면, 평소에 "이 문제는 지금 풀 수 있나 없나"를 몇 초 안에 가늠해본 경험이 있어야 합니다. 집에서 시간 제한 없이 풀던 학생은 이 판단을 해본 적이 없습니다.</p>
+
+        <h2>중3을 앞둔 겨울, 무엇을 해야 하는가</h2>
+
+        <p>이번 시험이 드러낸 세 가지가 그대로 겨울방학 과제입니다.</p>
+
+        <div class="system-cards">
+          <div class="system-card">
+            <h3>닮음을 다시 봐야 합니다</h3>
+            <p>42점이었고, 중3 과정의 삼각비와 원의 성질로 그대로 이어집니다. 여기서 남긴 구멍은 중3에서 더 커집니다. 특히 7~10번처럼 보조선을 스스로 긋고 관계를 복원하는 연습이 필요합니다. 문제집의 유형별 풀이를 외우는 방식으로는 안 됩니다.</p>
+          </div>
+          <div class="system-card">
+            <h3>보기형 판정 훈련이 필요합니다</h3>
+            <p>ㄱ·ㄴ·ㄷ을 각각 근거로 참·거짓을 가려내는 건 별도의 능력입니다. 고등학교 내신에서 비중이 더 커지는 형식이기도 합니다.</p>
+          </div>
+          <div class="system-card">
+            <h3>시간 안에 푸는 훈련입니다</h3>
+            <p>저희가 매일 테스트를 고수하는 이유가 여기 있습니다. 짧은 시간 안에 정해진 분량을 처리하는 경험이 쌓여야, 시험장에서 "지금 이걸 붙들 것인가 넘길 것인가"를 판단할 수 있습니다. 이건 집에서 혼자 문제집을 푸는 것으로는 만들어지지 않습니다.</p>
+          </div>
+        </div>
+
+        <p>중2 겨울은 <strong>중3 과정 선행보다 중2 과정의 구멍을 메우는 것이 먼저인 시기</strong>입니다. 특히 이번 시험에서 닮음에 42점이 걸렸고 그게 중3으로 이어진다면, 진도를 더 나가는 것보다 여기를 다지는 쪽이 1년 뒤 결과를 바꿉니다.</p>
+
+        <div class="cta-box">
+          <p>편하게 문의해 주세요</p>
+          <div class="cta-info">
+            <div class="cta-info-item">
+              <div class="label">위치</div>
+              <div class="value">수지 신봉종합상가 4층</div>
+            </div>
+            <div class="cta-divider"></div>
+            <div class="cta-info-item">
+              <div class="label">전화</div>
+              <div class="value">031-272-8209</div>
+            </div>
+            <div class="cta-divider"></div>
+            <div class="cta-info-item">
+              <div class="label">대상</div>
+              <div class="value">초5 — 고2</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="post-tags">
+          <span class="tag tag--school">#홍천중학교</span>
+          <span class="tag tag--type">#중2수학</span>
+          <span class="tag tag--type">#2학기기말</span>
+          <span class="tag tag--type">#시험분석</span>
+          <span class="tag tag--type">#도형의닮음</span>
+          <span class="tag tag--type">#경우의수</span>
+          <span class="tag tag--type">#확률</span>
+          <span class="tag tag--type">#중3준비</span>
+          <span class="tag tag--type">#겨울방학</span>
+          <span class="tag tag--type">#원장직강</span>
+          <span class="tag tag--type">#소수정예</span>
+          <span class="tag tag--type">#생각의힘수학학원</span>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="../assets/js/components.js"></script>
+</body>
+</html>
