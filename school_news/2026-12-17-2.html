@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="2026년 12월 17일 시행 홍천중학교 1학년 2학기 기말고사 수학 분석. 난이도 판단과 점수대별 해석까지 정리했습니다.">
+  <title>홍천중 1학년 2학기 기말 수학 분석 | 생각의힘 수학학원</title>
+  <link rel="canonical" href="https://thinkmath.kr/school_news/2026-12-17-2.html">
+  <link rel="stylesheet" href="../assets/css/style.css">
+
+  <style>
+    .post-wrap { max-width: 720px; margin: 0 auto; padding: 80px 24px; }
+    .post-back { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--color-text-light); margin-bottom: 40px; transition: color 0.2s; }
+    .post-back:hover { color: var(--color-text-main); }
+    .post-date { font-size: 13px; font-weight: 600; color: #b08800; margin-bottom: 12px; }
+    .post-title { font-size: 28px; font-weight: 700; color: var(--color-text-main); line-height: 1.4; margin-bottom: 40px; padding-bottom: 24px; border-bottom: 1px solid var(--color-border); }
+    .post-body { font-size: 16px; color: var(--color-text-sub); line-height: 2; }
+    .post-body p { margin-bottom: 20px; }
+    .post-body strong { color: var(--color-text-main); }
+    .post-body h2 { font-size: 20px; font-weight: 700; color: var(--color-text-main); margin: 52px 0 20px; padding-bottom: 12px; border-bottom: 2px solid var(--color-border); }
+
+    .info-table, .grade-table, .cmp-table { width: 100%; border-collapse: collapse; margin: 24px 0 32px; font-size: 14.5px; }
+    .info-table th, .info-table td, .grade-table th, .grade-table td, .cmp-table th, .cmp-table td { border: 1px solid var(--color-border); padding: 11px 14px; text-align: left; vertical-align: top; line-height: 1.7; }
+    .info-table th { background: var(--color-bg-soft, #f7f5f0); font-weight: 600; color: var(--color-text-main); width: 28%; }
+    .grade-table th, .cmp-table th { background: var(--color-bg-soft, #f7f5f0); font-weight: 600; color: var(--color-text-main); font-size: 13.5px; }
+    .grade-table td:first-child, .cmp-table td:first-child { white-space: nowrap; font-weight: 600; color: var(--color-text-main); }
+    .info-table td, .grade-table td, .cmp-table td { color: var(--color-text-sub); }
+
+    .unit-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 24px 0 10px; }
+    .unit-box { background: #E1F5EE; border: 1px solid #5DCAA5; border-radius: 8px; padding: 14px 8px; text-align: center; }
+    .unit-box .ub-t { font-size: 13.5px; font-weight: 700; color: #0F6E56; margin-bottom: 3px; }
+    .unit-box .ub-p { font-size: 16px; font-weight: 700; color: #0F6E56; margin-bottom: 4px; }
+    .unit-box .ub-s { font-size: 11.5px; color: #0F6E56; line-height: 1.5; }
+
+    .pair-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 16px 0 14px; }
+    .pair-box { border-radius: 8px; padding: 16px 18px; text-align: center; }
+    .pair-box.pb-n { background: var(--color-bg-soft, #f7f5f0); border: 1px solid var(--color-border); }
+    .pair-box.pb-h { background: #FAECE7; border: 1px solid #F0997B; }
+    .pair-box .pbt { font-size: 14.5px; font-weight: 700; margin-bottom: 4px; }
+    .pair-box .pbs { font-size: 12.5px; }
+    .pb-n .pbt { color: var(--color-text-main); } .pb-n .pbs { color: var(--color-text-sub); }
+    .pb-h .pbt, .pb-h .pbs { color: #993C1D; }
+
+    .chip-label { font-size: 12.5px; color: var(--color-text-light); margin: 0 0 8px; }
+    .chip-row { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 16px; }
+    .chip { flex: 1 1 48px; min-width: 48px; border-radius: 6px; padding: 9px 2px; text-align: center; background: var(--color-bg-soft, #f7f5f0); border: 1px solid var(--color-border); }
+    .chip.hot { background: #FAECE7; border: 1px solid #F0997B; }
+    .chip .cn { font-size: 13.5px; font-weight: 700; color: var(--color-text-main); display: block; }
+    .chip .cp { font-size: 11px; color: var(--color-text-light); }
+    .chip.hot .cn, .chip.hot .cp { color: #993C1D; }
+    .essay-bar { background: #FAEEDA; border: 1px solid #FAC775; border-radius: 6px; padding: 13px; text-align: center; font-size: 14px; font-weight: 700; color: #633806; margin-bottom: 14px; }
+
+    .struct-bar { display: flex; gap: 4px; margin: 20px 0 14px; }
+    .struct-bar div { border-radius: 6px; padding: 16px 4px; text-align: center; font-size: 15px; font-weight: 700; }
+    .sb-base { flex: 15; background: #E1F5EE; border: 1px solid #5DCAA5; color: #0F6E56; }
+    .sb-mid { flex: 40; background: var(--color-bg-soft, #f7f5f0); border: 1px solid var(--color-border); color: var(--color-text-main); }
+    .sb-top { flex: 45; background: #FAECE7; border: 1px solid #F0997B; color: #993C1D; }
+    .struct-desc { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 14px; }
+    .struct-desc > div { border-radius: 8px; padding: 14px 12px; text-align: center; }
+    .sd-base { background: #E1F5EE; border: 1px solid #5DCAA5; }
+    .sd-mid { background: var(--color-bg-soft, #f7f5f0); border: 1px solid var(--color-border); }
+    .sd-top { background: #FAECE7; border: 1px solid #F0997B; }
+    .struct-desc .sdt { font-size: 13.5px; font-weight: 700; margin-bottom: 5px; }
+    .struct-desc .sds { font-size: 12px; line-height: 1.6; }
+    .sd-base .sdt, .sd-base .sds { color: #0F6E56; }
+    .sd-mid .sdt { color: var(--color-text-main); } .sd-mid .sds { color: var(--color-text-sub); }
+    .sd-top .sdt, .sd-top .sds { color: #993C1D; }
+
+    .hard-head { background: #FAECE7; border: 1px solid #F0997B; border-radius: 8px; padding: 14px 16px; text-align: center; font-size: 14.5px; font-weight: 700; color: #993C1D; margin-bottom: 10px; }
+    .hard-three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 10px; }
+    .hard-three > div { background: var(--color-bg-soft, #f7f5f0); border: 1px solid var(--color-border); border-radius: 6px; padding: 12px 8px; text-align: center; }
+    .hard-three .htt { font-size: 13px; font-weight: 700; color: var(--color-text-main); margin-bottom: 3px; }
+    .hard-three .hts { font-size: 11.5px; color: var(--color-text-sub); line-height: 1.5; }
+    .flow-arrow { text-align: center; color: var(--color-text-light); font-size: 15px; line-height: 1; margin: 6px 0; }
+    .hard-warn { background: #FAECE7; border: 1px solid #F0997B; border-radius: 6px; padding: 13px; text-align: center; font-size: 13px; color: #993C1D; margin-bottom: 14px; }
+
+    .mini-caption { text-align: center; font-size: 13px; color: var(--color-text-light); margin: 12px 0 32px; line-height: 1.8; }
+
+    .highlight-box { border: 1px solid var(--color-border); background: var(--color-bg-soft, #f7f5f0); border-radius: 8px; padding: 22px 26px; margin: 24px 0; }
+    .highlight-box p { font-size: 15px; line-height: 1.9; margin: 0; color: var(--color-text-sub); }
+
+    .notice-box { background: #FAEEDA; border: 1px solid #FAC775; border-radius: 8px; padding: 18px 22px; margin: 16px 0 28px; }
+    .notice-box p { font-size: 14.5px; color: #633806; line-height: 1.85; margin: 0; }
+
+    .cta-box { border: 1px solid var(--color-border); border-radius: 10px; padding: 32px 28px; margin: 48px 0 32px; text-align: center; }
+    .cta-box p { font-size: 15px; color: var(--color-text-sub); margin-bottom: 20px; }
+    .cta-info { display: flex; justify-content: center; align-items: center; gap: 28px; flex-wrap: wrap; }
+    .cta-info-item .label { font-size: 11px; letter-spacing: 0.08em; color: var(--color-text-light); margin-bottom: 4px; }
+    .cta-info-item .value { font-size: 15px; font-weight: 600; color: var(--color-text-main); }
+    .cta-divider { width: 1px; height: 32px; background: var(--color-border); }
+
+    .post-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--color-border); }
+    .tag { display: inline-block; font-size: 12px; font-weight: 600; padding: 4px 12px; border-radius: 20px; letter-spacing: 0.03em; }
+    .tag--school { background: #e8f0fb; color: #1a5abf; border: 1px solid #c0d4f5; }
+    .tag--type { background: #fdf5e0; color: #8a6200; border: 1px solid #f0d878; }
+
+    @media (max-width: 560px) {
+      .post-title { font-size: 22px; }
+      .unit-row { grid-template-columns: 1fr 1fr; }
+      .pair-row, .struct-desc, .hard-three { grid-template-columns: 1fr; }
+      .chip { flex: 1 1 42px; min-width: 42px; }
+    }
+  </style>
+</head>
+
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <div class="post-wrap">
+
+      <a href="../news/index.html" class="post-back">
+        <i class="fa-solid fa-arrow-left"></i> 목록으로 돌아가기
+      </a>
+
+      <p class="post-date">2026년 12월 17일</p>
+
+      <h1 class="post-title">홍천중 1학년 기말<br>실력이 그대로 나온 시험입니다</h1>
+
+      <div class="post-body">
+
+        <p>2026년 12월 17일 치러진 홍천중학교 1학년 2학기 기말고사 수학 시험지를 분석했습니다.</p>
+
+        <p>결론부터 말씀드리면 <strong>잘 준비한 학생은 잘 봤고, 빈틈이 있던 학생은 그만큼 빠진 시험</strong>입니다. 운이나 벼락치기가 끼어들 여지가 거의 없는 구조라, <strong>이번 점수는 아이의 현재 상태를 꽤 정확하게 보여준다고 보셔도 됩니다.</strong></p>
+
+        <h2>시험 개요</h2>
+
+        <table class="info-table">
+          <tr><th>시행</th><td>2026년 12월 17일 3교시</td></tr>
+          <tr><th>구성</th><td>선다형 22문항 90점 + 논술형 1문항 10점</td></tr>
+          <tr><th>배점</th><td>3점 5문항 / 4점 10문항 / 5점 7문항 / 논술 10점</td></tr>
+        </table>
+
+        <h2>단원별 배점 — 거의 균등합니다</h2>
+
+        <div class="unit-row">
+          <div class="unit-box">
+            <div class="ub-t">기본도형 · 합동</div>
+            <div class="ub-p">23점</div>
+            <div class="ub-s">1 2 3 5 6 7</div>
+          </div>
+          <div class="unit-box">
+            <div class="ub-t">평면도형</div>
+            <div class="ub-p">28점</div>
+            <div class="ub-s">4 8 9 10 11 12 13</div>
+          </div>
+          <div class="unit-box">
+            <div class="ub-t">입체도형</div>
+            <div class="ub-p">27점</div>
+            <div class="ub-s">14 15 16 17 논술</div>
+          </div>
+          <div class="unit-box">
+            <div class="ub-t">통계</div>
+            <div class="ub-p">22점</div>
+            <div class="ub-s">18 19 20 21 22</div>
+          </div>
+        </div>
+
+        <div class="pair-row">
+          <div class="pair-box pb-n">
+            <div class="pbt">한 단원만 잘해서는</div>
+            <div class="pbs">점수가 올라가지 않습니다</div>
+          </div>
+          <div class="pair-box pb-h">
+            <div class="pbt">한 단원이 비면</div>
+            <div class="pbs">그만큼 그대로 빠집니다</div>
+          </div>
+        </div>
+        <p class="mini-caption">네 단원이 22점에서 28점 사이입니다<br>전 범위를 고르게 아는지를 묻는 설계입니다</p>
+
+        <h2>5점 문항이 시험지 전체에 흩어져 있습니다</h2>
+
+        <p class="chip-label">1번 — 11번</p>
+        <div class="chip-row">
+          <div class="chip"><span class="cn">1</span><span class="cp">3점</span></div>
+          <div class="chip"><span class="cn">2</span><span class="cp">3점</span></div>
+          <div class="chip hot"><span class="cn">3</span><span class="cp">5점</span></div>
+          <div class="chip"><span class="cn">4</span><span class="cp">4점</span></div>
+          <div class="chip"><span class="cn">5</span><span class="cp">4점</span></div>
+          <div class="chip hot"><span class="cn">6</span><span class="cp">5점</span></div>
+          <div class="chip"><span class="cn">7</span><span class="cp">3점</span></div>
+          <div class="chip hot"><span class="cn">8</span><span class="cp">5점</span></div>
+          <div class="chip"><span class="cn">9</span><span class="cp">3점</span></div>
+          <div class="chip"><span class="cn">10</span><span class="cp">3점</span></div>
+          <div class="chip"><span class="cn">11</span><span class="cp">4점</span></div>
+        </div>
+
+        <p class="chip-label">12번 — 22번</p>
+        <div class="chip-row">
+          <div class="chip"><span class="cn">12</span><span class="cp">4점</span></div>
+          <div class="chip hot"><span class="cn">13</span><span class="cp">5점</span></div>
+          <div class="chip"><span class="cn">14</span><span class="cp">4점</span></div>
+          <div class="chip"><span class="cn">15</span><span class="cp">4점</span></div>
+          <div class="chip"><span class="cn">16</span><span class="cp">4점</span></div>
+          <div class="chip hot"><span class="cn">17</span><span class="cp">5점</span></div>
+          <div class="chip"><span class="cn">18</span><span class="cp">4점</span></div>
+          <div class="chip"><span class="cn">19</span><span class="cp">4점</span></div>
+          <div class="chip"><span class="cn">20</span><span class="cp">4점</span></div>
+          <div class="chip hot"><span class="cn">21</span><span class="cp">5점</span></div>
+          <div class="chip hot"><span class="cn">22</span><span class="cp">5점</span></div>
+        </div>
+
+        <div class="essay-bar">논술형 1문항 · 10점 — 과정을 서술해야 점수가 나옵니다</div>
+
+        <p class="mini-caption">5점 일곱 문항이 3·6·8·13·17·21·22번으로 흩어져 있습니다<br>한 구간에서 막혀도 다른 곳에서 만회할 수 있는 배치입니다</p>
+
+        <h2>난이도 — 문항은 중, 시험은 중상</h2>
+
+        <p>문항을 하나씩 떼어놓고 보면 어렵지 않습니다. 교육과정을 벗어난 것도, 계산이 지저분한 것도 없습니다. 킬러 문항이라 부를 만한 것도 없습니다. <strong>시간을 넉넉히 주고 하나씩 풀게 하면 대부분 풀 수 있는 수준</strong>입니다.</p>
+
+        <p>그런데 시험으로 묶으면 체감이 올라갑니다. 이유는 하나입니다. <strong>바닥이 얕습니다.</strong></p>
+
+        <div class="struct-bar">
+          <div class="sb-base">15점</div>
+          <div class="sb-mid">40점</div>
+          <div class="sb-top">45점</div>
+        </div>
+        <div class="struct-desc">
+          <div class="sd-base">
+            <div class="sdt">기본 · 3점 5문항</div>
+            <div class="sds">1 2 7 9 10번<br>개념을 알면 바로 풀림</div>
+          </div>
+          <div class="sd-mid">
+            <div class="sdt">계산 · 4점 10문항</div>
+            <div class="sds">식을 세우면 풀림<br>어설프면 막힘</div>
+          </div>
+          <div class="sd-top">
+            <div class="sdt">변별 · 5점 + 논술</div>
+            <div class="sds">35점 + 10점<br>여러 개념을 엮어야 함</div>
+          </div>
+        </div>
+        <p class="mini-caption">바닥이 15점뿐입니다. 아는 것만 골라 풀어서는 점수가 쌓이지 않습니다.</p>
+
+        <p>3점 문항이 다섯 개, 15점뿐입니다. 나머지 85점이 4점 이상입니다. 보통 시험은 기본 문항으로 50~60점을 깔아주고 그 위에서 변별하는데, 이 시험은 그 완충 구간이 없습니다. <strong>"쉬운 것만 골라 풀어서 기본 점수는 챙긴다"가 통하지 않습니다.</strong></p>
+
+        <div class="highlight-box">
+          <p><strong>가운데 40점 구간이 실질적인 분기점입니다.</strong> 4점 열 문항은 발상이 필요한 문제가 아닙니다. 14번은 조건에서 n을 구하는 식을 세우면 되고, 16번은 부피로 높이를 역산하면 되고, 18번은 줄기와 잎을 정렬해서 평균·중앙값·최빈값을 각각 적용하면 됩니다. 배운 대로 하면 풀립니다.</p>
+        </div>
+
+        <p>그래서 여기가 정직합니다. 개념을 정확히 알고 손으로 풀어본 학생은 다 맞고, 눈으로 익힌 학생은 반쯤 틀립니다. <strong>잘하던 학생은 잘 보고, 빈틈이 있던 학생은 그만큼 빠지는 이유가 여기 있습니다.</strong></p>
+
+        <h2>점수대별로는 이렇게 갈렸을 것으로 봅니다</h2>
+
+        <p>아래는 배점 구조에서 역산한 <strong>저희 판단</strong>입니다. 실제 성적 분포와는 다를 수 있습니다.</p>
+
+        <table class="grade-table">
+          <thead>
+            <tr><th>구간</th><th>어떤 상태인가</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>90점 이상</td><td>네 단원에 빈틈이 없고, 5점 일곱 개 중 다섯 이상을 잡고, 논술형 과정까지 완결</td></tr>
+            <tr><td>80점대</td><td>4점 구간은 거의 확보했고 5점에서 두세 개를 놓친 경우</td></tr>
+            <tr><td>70점대</td><td>4점 구간에서 흔들리기 시작한 경우 — 개념은 아는데 손이 덜 익은 상태</td></tr>
+            <tr><td>60점대 이하</td><td>특정 단원이 통째로 비어 있는 경우</td></tr>
+          </tbody>
+        </table>
+
+        <p><strong>70점대와 80점대의 차이가 5점 문항이 아니라 4점 문항에서 생깁니다.</strong> 이게 이 시험의 중요한 특징입니다. 어려운 문제를 못 풀어서가 아니라, 풀 수 있어야 할 문제를 놓쳐서 벌어진 차이라는 뜻입니다.</p>
+
+        <h2>2학년 시험과 성격이 정반대입니다</h2>
+
+        <p>같은 날 같은 교시에 치러진 2학년 시험지를 함께 분석했는데, 설계가 완전히 다릅니다.</p>
+
+        <table class="cmp-table">
+          <thead>
+            <tr><th>구분</th><th>1학년</th><th>2학년</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>5점 배치</td><td>일곱 개가 흩어짐</td><td>7~10번, 22~24번에 뭉침</td></tr>
+            <tr><td>단원 배분</td><td>네 단원 균등 (22~28점)</td><td>닮음 한 단원에 42점</td></tr>
+            <tr><td>논술형</td><td>10점</td><td>없음</td></tr>
+            <tr><td>변별 방식</td><td>전 범위 실력</td><td>시간 운영 능력</td></tr>
+          </tbody>
+        </table>
+
+        <p>2학년은 5점이 한 구간에 몰려 있어서 <strong>거기서 막히면 20점이 한꺼번에 날아갑니다.</strong> 실제로 2학년 학생들이 시간 부족을 호소했습니다. 반면 1학년은 5점이 퍼져 있어서 한 군데 막혀도 다른 데서 만회됩니다. <strong>시간보다 실력이 그대로 반영되는 구조</strong>입니다.</p>
+
+        <h2>변별 문항 두 개</h2>
+
+        <div class="hard-head">3번 — 잘라낸 입체에서 세 가지를 각각 세기</div>
+        <div class="hard-three">
+          <div>
+            <div class="htt">a · 꼬인위치 모서리</div>
+            <div class="hts">BF와 만나지도 평행도 아닌</div>
+          </div>
+          <div>
+            <div class="htt">b · 한 직선에서 만나는 면</div>
+            <div class="hts">면 BFC 기준</div>
+          </div>
+          <div>
+            <div class="htt">c · 평행한 모서리</div>
+            <div class="hts">AD와 평행</div>
+          </div>
+        </div>
+        <div class="flow-arrow">↓</div>
+        <div class="hard-warn">셋 중 하나만 어긋나도 a+b+c가 틀립니다</div>
+
+        <p><strong>3번</strong>은 직육면체를 세 꼭짓점으로 잘라낸 입체를 다룹니다. 여기서 실수가 나오기 쉬운 지점은 <strong>잘라내기 전 직육면체로 세는 것</strong>입니다. 잘린 면이 새로 생기면서 모서리와 면의 관계가 달라지는데, 그걸 놓치면 세 값이 전부 어긋납니다.</p>
+
+        <div class="hard-head">22번 — 상대도수를 기약분수로 바꿔 전체 학생 수를 역산</div>
+
+        <p><strong>22번</strong>은 상대도수 0.125를 1/8로, 0.1을 1/10으로 바꾸는 데서 출발합니다. 도수가 자연수여야 하므로 전체 학생 수는 8과 10의 공배수, 즉 <strong>40의 배수</strong>가 됩니다. 거기서 a와 b의 최대공약수가 4라는 조건으로 답을 찾습니다.</p>
+
+        <p>문제 안에 두 학생이 "각 계급의 상대도수를 기약분수로 나타내볼까?", "각 계급의 도수는 자연수니까…"라고 대화하는 장면이 있는데, <strong>이게 풀이 방향을 알려주는 장치</strong>입니다. 그걸 단서로 읽은 학생과 그림으로 지나친 학생이 갈립니다.</p>
+
+        <h2>논술형 10점</h2>
+
+        <p>반지름 4cm 원기둥 가운데를 반지름 2cm로 뚫은 물통을, 반지름 3cm 반구 그릇으로 몇 번 부어 채우는지 묻습니다. 물통 부피, 반구 부피, 나눗셈 세 단계입니다.</p>
+
+        <div class="notice-box">
+          <p>계산 자체는 깔끔하지만 <strong>과정을 써야 점수가 나옵니다.</strong> 2학년 시험에는 논술형이 없는데 1학년에는 10점이 배정됐습니다. 답만 맞히고 식을 안 쓴 학생은 감점되고, 반대로 답이 틀려도 과정이 맞으면 부분점수를 받습니다.</p>
+        </div>
+
+        <h2>이번 성적표는 믿으셔도 됩니다</h2>
+
+        <p>이 시험의 가장 큰 특징은 <strong>점수가 실력을 정직하게 반영한다</strong>는 점입니다.</p>
+
+        <p>5점이 흩어져 있어 시간 압박이 적었고, 4점 열 문항이 배운 대로 풀리는 문제였고, 네 단원이 고르게 나왔습니다. 이런 시험에서는 <strong>운 좋게 잘 보거나 억울하게 못 보는 경우가 드뭅니다.</strong></p>
+
+        <p>그래서 이번 점수는 아이의 1학년 수학 상태를 꽤 정확하게 보여주는 자료입니다. <strong>점수보다 중요한 건 어느 단원에서 빠졌는가</strong>입니다. 네 단원이 균등하게 나왔으니, 틀린 문항을 단원별로 분류해보면 어디가 비었는지가 바로 보입니다.</p>
+
+        <h2>2학년을 앞둔 겨울</h2>
+
+        <p>같은 날 치러진 2학년 시험지를 함께 봤는데, 거기서 <strong>도형의 닮음에 42점</strong>이 걸려 있었습니다. 1학년의 평면도형·입체도형이 그 바로 앞 단계입니다.</p>
+
+        <p>1학년 기하에서 구멍이 있는 상태로 올라가면 2학년 닮음에서 그대로 드러납니다. 그리고 2학년 시험은 이번 1학년 시험과 달리 <strong>5점이 한 구간에 몰려 있어서, 막히면 20점이 한꺼번에 날아가는 구조</strong>입니다. 지금 메워두는 것과 그때 가서 메우는 것의 비용이 다릅니다.</p>
+
+        <p>겨울방학에 2학년 과정을 미리 나가는 것도 좋지만, <strong>이번 시험에서 빠진 단원이 있다면 그걸 먼저 닫는 것</strong>이 순서입니다. 1학년 기하는 2학년 닮음의 전제라서, 여기를 건너뛰면 선행을 나가도 결국 같은 자리에서 막힙니다.</p>
+
+        <div class="cta-box">
+          <p>편하게 문의해 주세요</p>
+          <div class="cta-info">
+            <div class="cta-info-item">
+              <div class="label">위치</div>
+              <div class="value">수지 신봉종합상가 4층</div>
+            </div>
+            <div class="cta-divider"></div>
+            <div class="cta-info-item">
+              <div class="label">전화</div>
+              <div class="value">031-272-8209</div>
+            </div>
+            <div class="cta-divider"></div>
+            <div class="cta-info-item">
+              <div class="label">대상</div>
+              <div class="value">초5 — 고2</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="post-tags">
+          <span class="tag tag--school">#홍천중학교</span>
+          <span class="tag tag--type">#중1수학</span>
+          <span class="tag tag--type">#2학기기말</span>
+          <span class="tag tag--type">#시험분석</span>
+          <span class="tag tag--type">#난이도분석</span>
+          <span class="tag tag--type">#중2준비</span>
+          <span class="tag tag--type">#겨울방학</span>
+          <span class="tag tag--type">#원장직강</span>
+          <span class="tag tag--type">#소수정예</span>
+          <span class="tag tag--type">#생각의힘수학학원</span>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="../assets/js/components.js"></script>
+</body>
+</html>
